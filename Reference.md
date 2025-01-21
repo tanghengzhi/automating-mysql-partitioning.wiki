@@ -1,0 +1,1 @@
+https://medium.com/@kanwararyan1/automating-mysql-partitioning-159aeea15585
